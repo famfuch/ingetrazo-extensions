@@ -8,7 +8,7 @@ download = "https://raw.githubusercontent.com/famfuch/rgl-shadow-engine/v0.4.0-b
 sha256 = "f11211db8dedd4a051846d2be1b7fa19c591421c972b0a75843ad5c57484e69b"
 ingetrazo = "0.6.5.1"
 tags = ["rendering", "architecture"]
-
+screenshot = "rgl_shadow_engine.jpg"
 [name]
 en = "RGL Shadow Engine"
 
